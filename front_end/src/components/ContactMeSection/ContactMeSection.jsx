@@ -13,9 +13,11 @@ const ContactMeSection = () => {
           description={
             <>
               I'm available to collaborate on full-stack web projects, develop
-              APIs, or build interactive applications using <b>React</b>,{' '}
-              <b>Node.js</b>, and <b>MongoDB</b>.{' '}
-              <b>Email me, and I'll reply as soon as possible</b>.
+              APIs, or build interactive applications{' '}
+              <span>
+                using <b>React</b>, <b>Node.js</b>, and <b>MongoDB</b>.{' '}
+                <b>Email me, and I'll reply as soon as possible</b>.
+              </span>
             </>
           }
         />

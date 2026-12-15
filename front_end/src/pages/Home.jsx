@@ -77,8 +77,10 @@ const Home = () => {
         description={
           <>
             Check out my GitHub to <b>explore my code</b>, see{' '}
-            <b>what I'm building</b>, and learn more about my{' '}
-            <b>full-stack JavaScript projects</b>!
+            <b>what I'm building</b>, and learn more about{' '}
+            <span>
+              my <b>full-stack JavaScript projects</b>!
+            </span>
           </>
         }
       />

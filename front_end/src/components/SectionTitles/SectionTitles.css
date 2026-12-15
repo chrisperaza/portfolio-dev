@@ -31,11 +31,20 @@
     font-weight: var(--text-normal);
     font-size: var(--text-small);
     line-height: 22px;
-    max-width: 700px;
+    max-width: 500px;
 
     @media (min-width: 992px) {
+      max-width: 700px;
       font-size: 18px;
       line-height: 30px;
+    }
+
+    span {
+      display: none;
+
+      @media (min-width: 768px) {
+        display: inline;
+      }
     }
   }
 }
