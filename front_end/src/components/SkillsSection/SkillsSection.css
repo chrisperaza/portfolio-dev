@@ -2,8 +2,9 @@
 /*** SKILLS SECTION ***/
 /*****************************/
 .skillsContainer {
-  width: 100%;
-  max-width: 1000px;
+  width: 90%;
+  max-width: 600px;
+  margin: 0 auto;
   justify-items: center;
   display: flex;
   flex-direction: column;
@@ -11,18 +12,25 @@
   align-items: center;
   padding: 60px 0 70px 0;
 
-  @media (min-width: 992px) {
+  @media (min-width: 768px) {
+    width: 80%;
+    max-width: 750px;
     flex-direction: row;
-    padding: 100px 0;
-    margin: 0 auto;
+    padding: 60px 0;
     justify-content: space-between;
     align-items: flex-start;
+    gap: 60px;
+  }
+
+  @media (min-width: 992px) {
+    padding: 100px 0;
+    max-width: 1000px;
   }
 
   .sectionTitles {
     gap: 0;
 
-    @media (min-width: 992px) {
+    @media (min-width: 768px) {
       padding: 0;
       align-items: start;
       gap: 25px;
@@ -30,9 +38,12 @@
     }
 
     h3 {
+      @media (min-width: 768px) {
+        text-align: start;
+      }
+
       @media (min-width: 992px) {
         font-size: 50px;
-        text-align: start;
         font-weight: var(--text-normal);
       }
     }
@@ -40,7 +51,7 @@
     h3 span {
       display: none;
 
-      @media (min-width: 992px) {
+      @media (min-width: 768px) {
         display: inline;
       }
     }
@@ -48,7 +59,7 @@
     p {
       display: none;
 
-      @media (min-width: 992px) {
+      @media (min-width: 768px) {
         display: block;
         text-align: start;
       }
@@ -65,16 +76,12 @@
     /** background-color: var(--container); **/
     border-radius: 10px;
 
-    @media (min-width: 992px) {
-      /* display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 55px;
-      align-items: start; */
-      /* flex-direction: row;
-      align-items: start;
-      justify-content: space-between; */
+    @media (min-width: 768px) {
       align-items: start;
       width: fit-content;
+    }
+
+    @media (min-width: 992px) {
       gap: 18px;
     }
 
@@ -84,10 +91,15 @@
       gap: 15px;
       align-items: center;
 
-      @media (min-width: 992px) {
+      @media (min-width: 768px) {
         /* gap: 35px;
         max-width: 280px; */
+        gap: 10px;
         align-items: start;
+      }
+
+      @media (min-width: 992px) {
+        gap: 15px;
       }
 
       .skillsSection-text {
@@ -96,11 +108,14 @@
         font-size: var(--text-small);
         line-height: 20px;
 
+        @media (min-width: 768px) {
+          color: var(--title);
+          font-weight: var(--text-normal);
+        }
+
         @media (min-width: 992px) {
           font-size: 16px;
           line-height: 26px;
-          color: var(--title);
-          font-weight: var(--text-normal);
         }
       }
       .skillsSection-list {

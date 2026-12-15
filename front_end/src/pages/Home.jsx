@@ -27,7 +27,7 @@ const Home = () => {
     setShowMore(!showMore);
   };
 
-  const isDesktop = useMediaQuery('(min-width: 992px');
+  const isDesktop = useMediaQuery('(min-width: 953px');
 
   const itemsQuantity = isDesktop ? 9 : showMore ? 6 : 3;
   const additionalClassName1 = showMore ? 'hide' : 'showMoreProjectsButton';
