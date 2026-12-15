@@ -39,6 +39,7 @@
   --text-light: 200;
   --text-lighter: 100;
   /* screens size */
+  --screen-tablet: 768px;
   --screen-large: 992px;
 }
 
