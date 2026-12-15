@@ -21,7 +21,7 @@ const AboutMeSection = () => {
         <div className='aboutMe-infoSection-container'>
           <div className='aboutMe-infoSection-titlesContainer'>
             <div>
-              <h3>Full-Stack JavaScript Software Developer</h3>
+              <h3>Full-stack JavaScript Software Developer</h3>
             </div>
           </div>
           <p className='aboutMe-infoSection-text'>
