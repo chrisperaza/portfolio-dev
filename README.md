@@ -1,56 +1,22 @@
-# Overview
+# Christian Peraza - Developer Portfolio
 
-This is a portfolio website designed to showcase my projects, skills, and achievements in software development.
+I'm a full-stack **JavaScript** Developer, skilled in the **MERN stack** and **UI/UX design**. Through this portfolio, I demonstrate my skills in developing dynamic web pages and establishing the connection between the frontend and the backend.
 
-This portfolio is built using **JavaScript** as the primary language and **React** for the frontend to generate web pages dynamically.
+💻 **Live Demo:** [Portfolio Website ↗](https://portfolio-dev-l5fq.onrender.com)
 
-For the backend, I used **Node** and **Express** to create the API, and **MongoDB** to set up and manage the database.
+![Portfolio Preview](https://res.cloudinary.com/dx29auvvm/image/upload/v1797449238/portfolio-dev-demo-cover-2_pjqrtx.png)
 
-Through this project, I demonstrate my skills in developing dynamic web pages and establishing the connection between the frontend and the backend.
+## ⛵ What you will find
 
-**How to install:** Once you have downloaded the project, simply run the following command at the root:
+- **Featured projects:** These include original ones, some clones, and landing pages, among others.
 
-```bash
-npm run build
-```
+- **Skills and technologies:** Discover the key technologies I have mastered and use to solve real-world problems.
 
-**How to run the project locally:**
+- **About me:** Learn more about my journey and academic background, my achievements, and my goals.
 
-1 - Go to front_end folder:
+- **Contact:** I'm available to collaborate on full-stack web projects. Email me or contact me via LinkedIn, and I'll reply as soon as possible.
 
-```bash
-cd front_end
-```
-
-2 - Run the following command:
-
-```bash
-npm run dev
-```
-
-🚀 **Website link:**
-
-[Portfolio Website](https://portfolio-dev-l5fq.onrender.com)
-
-▶️ **Video demo:**
-
-[Portfolio Video Demo](https://youtu.be/3MZY8ECfb38)
-
-## Web Pages
-
-- **Home page:** This is the main page featuring the hero banner, featured projects and other projects, my skills, achievements, and a contact section. Currently, the only link to access this page is the website logo.
-
-- **Projects page:** This page displays a broader range of projects than the home page. In addition to the banner and projects section, it includes a section with a link to my GitHub. It also dynamically renders the achievements and contact sections. Currently, there are two buttons on the home page to access this page: one in the banner labeled "Check out my projects" and another just above the Skills section labeled "Check out more projects."
-
-Both pages share the following elements, which are dynamically generated as components:
-
-- Header
-- Projects section
-- About Me section
-- Contact Me section
-- Footer
-
-## Development Environment
+## 🛠️ Development Environment
 
 - **React**: to create the application and develop the entire frontend using components
 - **Vite**: as a frontend build tool
@@ -67,30 +33,41 @@ Both pages share the following elements, which are dynamically generated as comp
 - **Git**: as a version control tool to add and commit changes, maintaining a history of them
 - And **JavaScript**: as the primary development language
 
-## Useful Websites
+## 🖥️ Running Locally
 
-- [React Getting Started](https://www.w3schools.com/react/react_getstarted.asp)
-- [Getting Started | Vite](https://vite.dev/guide/)
-- [Quick Start - React](https://react.dev/learn)
-- [React Props](https://www.w3schools.com/react/react_props.asp)
-- [React Router](https://www.w3schools.com/react/react_router.asp)
-- [Set Up with React | Font Awesome](https://docs.fontawesome.com/web/use-with/react/)
-- [Deploying on Render](https://render.com/docs/deploys)
+> [!NOTE]
+> This project uses an automated script that installs dependencies (for both the frontend and backend) and builds the React application in a single step. So, you don't need to run _npm install_, just follow the steps below.
 
-## Future Work
+**1 -** Clone the project and navigate to the root folder:
 
-- Add the correct links to the header navigation
+```bash
+git clone https://github.com/chrisperaza/portfolio-dev.git
+```
 
-- Create the "Blue Button" component
+```bash
+cd portfolio-dev
+```
 
-- Add functionality to download my resume when clicking the "Resume" or "Download Resume" button
+**2 -** Run the following at the root to install dependencies and build the project:
 
-- Link the "Let's talk" button in the main banner to my email address
+```bash
+npm run build
+```
 
-- Edit paragraphs in various sections, as there is repeated content
+**3 -** Navigate to the frontend directory and start the development server:
 
-- Create and update the database for the other projects with accurate information, replacing the current placeholder data
+```bash
+cd front_end
+```
 
-- Improve the "Skills" and "About Me" sections
+```bash
+npm run dev
+```
 
-- Implement the tablet view, as currently only the mobile and desktop views are developed
+## 📬 Contact
+
+- **Email:** [christianperaza2000@gmail.com ↗](mailto:christianperaza2000@gmail.com)
+
+- **LinkedIn:** [https://www.linkedin.com/in/chrisperaza ↗](https://www.linkedin.com/in/chrisperaza)
+
+- **GitHub:** [https://github.com/chrisperaza ↗](https://github.com/chrisperaza)
