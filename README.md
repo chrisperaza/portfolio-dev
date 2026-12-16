@@ -4,7 +4,7 @@ I'm a full-stack **JavaScript** Developer, skilled in the **MERN stack** and **U
 
 💻 **Live Demo:** [Portfolio Website ↗](https://portfolio-dev-l5fq.onrender.com)
 
-![Portfolio Preview](https://res.cloudinary.com/dx29auvvm/image/upload/v1797449238/portfolio-dev-demo-cover-2_pjqrtx.png)
+![Portfolio Preview](https://res.cloudinary.com/dx29auvvm/image/upload/v1797453997/portfolio-dev-demo-cover-2_yddpkz.png)
 
 ## ⛵ What you will find
 
