@@ -1,7 +1,9 @@
 export function downloadCV() {
   // Cloudinary url
   const fileUrl =
-    'https://res.cloudinary.com/dx29auvvm/image/upload/fl_attachment/v1792690082/chrisperaza-cv_ft4eop.pdf';
+    'https://res.cloudinary.com/dx29auvvm/image/upload/fl_attachment/v1792690082/chrisperaza-cv_ohwyk7.pdf';
+  // To update the CV file, just change the name after the last slash '/'. Ex.:
+  // https://res.cloudinary.com/dx29auvvm/image/upload/fl_attachment/v1792690082/<CHANGE_THIS_PART>
 
   // Crate an <a> element
   const link = document.createElement('a');
