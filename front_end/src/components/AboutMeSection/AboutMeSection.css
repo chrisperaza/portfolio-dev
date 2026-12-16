@@ -18,10 +18,14 @@
     gap: 30px;
     align-items: center;
 
-    @media (min-width: 992px) {
+    @media (min-width: 768px) {
       flex-direction: row;
-      padding: 100px 60px 110px 60px;
+      gap: 40px;
       justify-content: space-between;
+    }
+
+    @media (min-width: 992px) {
+      padding: 100px 60px 110px 60px;
       border-radius: 30px;
     }
 
@@ -53,7 +57,6 @@
         flex-direction: row;
         align-items: center;
         gap: 15px;
-        justify-content: center;
 
         @media (min-width: 992px) {
           width: 100%;
@@ -64,25 +67,14 @@
           display: flex;
           flex-direction: column;
           align-items: start;
-          text-align: start;
           gap: 15px;
 
           @media (min-width: 992px) {
             width: 100%;
-            text-align: start;
             align-items: flex-start;
             gap: 18px;
           }
 
-          /* h3 {
-            color: var(--content);
-            font-weight: var(--text-bold);
-            font-size: var(--text-small);
-
-            @media (min-width: 992px) {
-              font-size: 18px;
-            }
-          } */
           h3 {
             color: var(--title);
             font-weight: var(--text-normal);
@@ -125,18 +117,35 @@
         flex-direction: column;
         gap: 15px;
 
-        @media (min-width: 992px) {
-          margin-top: 10px;
-          gap: 35px;
+        @media (min-width: 768px) {
           flex-direction: row;
+          margin-top: 10px;
+          gap: 25px;
+
+          span {
+            display: none;
+          }
+        }
+
+        @media (min-width: 992px) {
+          gap: 35px;
+        }
+
+        @media (min-width: 1060px) {
+          span {
+            display: inline;
+          }
         }
 
         .bluePillButton {
           margin-top: 10px;
-          @media (min-width: 992px) {
+          @media (min-width: 768px) {
             max-width: fit-content;
-            padding: 15px 50px;
             margin-top: 0;
+          }
+
+          @media (min-width: 992px) {
+            padding: 15px 50px;
           }
         }
 

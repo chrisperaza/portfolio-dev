@@ -34,7 +34,11 @@ const AboutMeSection = () => {
           </p>
           <div className='aboutMe-infoSection-buttons'>
             <BluePillButton
-              text='Download my Resume'
+              text={
+                <>
+                  <span>Download my </span>Resume
+                </>
+              }
               title='Download my Resume'
               clickFunction={downloadCV}
             />
@@ -45,7 +49,11 @@ const AboutMeSection = () => {
               rel='noopener noreferrer'
             >
               <ArrowButton
-                text='Professional network & experience'
+                text={
+                  <>
+                    Professional <span>network & </span>experience
+                  </>
+                }
                 title='Check out my LinkedIn'
               />
             </a>

@@ -41,6 +41,8 @@
   /* screens size */
   --screen-tablet: 768px;
   --screen-large: 992px;
+  --screen-show-allProjects: 953px;
+  --screen-aboutMe-btns: 1060px;
 }
 
 /*****************************/
