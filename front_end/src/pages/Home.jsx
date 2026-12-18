@@ -29,7 +29,8 @@ const Home = () => {
 
   const isDesktop = useMediaQuery('(min-width: 953px');
 
-  const itemsQuantity = isDesktop ? 9 : showMore ? 6 : 3;
+  // When I have more the 6 projects done, modify the number after "isDesktop ?" to show more on desktop
+  const itemsQuantity = isDesktop ? 6 : showMore ? 6 : 3;
   const additionalClassName1 = showMore ? 'hide' : 'showMoreProjectsButton';
   const additionalClassName2 = showMore ? '' : 'hide';
   // const btnName = showMore ? 'less' : 'more';
